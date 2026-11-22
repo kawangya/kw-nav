@@ -935,6 +935,11 @@
               "name": "腾讯微云",
               "url": "https://www.weiyun.com/",
               "desc": "腾讯出品的云存储与文件分享服务，网页版直接用微信扫码登录，主打\"简单可靠、跟微信生态打通\"。"
+            },
+            {
+              "name": "简函云记",
+              "url": "https://jianhancloud.cn/ 邀请.html?invite=QHVML87Z",
+              "desc": "个人文档笔记的静态托管 + 直链分享平台，把 HTML、Markdown、代码、图片统一托管后生成可直链访问的静态网页，主打\"内容加密由你掌控\"。"
             }
           ]
         },
