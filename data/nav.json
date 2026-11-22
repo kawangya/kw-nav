@@ -1122,7 +1122,118 @@
         {
           "id": "group_1795229090555",
           "title": "壁纸",
-          "items": []
+          "items": [
+            {
+              "name": "wallhaven",
+              "url": "https://wallhaven.cc/",
+              "desc": "Wallhaven 是全球最大的社区驱动型高清壁纸库，2014 年由原 Wallbase 崩站后的老用户重建，主打“无水印、无强制压缩、无广告墙”的纯粹壁纸体验。",
+              "links": [
+                {
+                  "text": "第三方程序",
+                  "url": "https://github.com/leoFitz1024/wallhaven"
+                },
+                {
+                  "text": "第三方APP",
+                  "url": "https://www.wallhaven.top/"
+                }
+              ]
+            },
+            {
+              "name": "pixiv",
+              "url": "https://www.pixiv.net/",
+              "desc": "日本原作者社区型插画/漫画/小说投稿平台，2004 年上线，pixiv 株式会社运营，注册和使用免费，隐私政策最近一次更新是 2024 年 5 月 28 日。",
+              "links": [
+                {
+                  "text": "Shaft(第三方APP)",
+                  "url": "https://github.com/CeuiLiSA/Pixiv-Shaft"
+                },
+                {
+                  "text": "PixEz(第三方客户端)",
+                  "url": "https://github.com/Notsfsssf/pixez-flutter"
+                },
+                {
+                  "text": "Pixeval(第三方客户端)",
+                  "url": "https://github.com/Pixeval/Pixeval"
+                },
+                {
+                  "text": "PixivBiu(第三方客户端)",
+                  "url": "https://github.com/txperl/PixivBiu"
+                }
+              ]
+            },
+            {
+              "name": "K站",
+              "url": "https://konachan.net/",
+              "desc": "二次元壁纸向的 Booru 图库，当前收录 214,219 张，跑在 Moebooru 6.0.0​ 上。"
+            },
+            {
+              "name": "Z站",
+              "url": "https://www.zerochan.net/",
+              "desc": "老牌二次元角色向图像板，2005 年由日本创办，主打按作品 / 角色聚合高清插画、官方图、同人图和壁纸。"
+            },
+            {
+              "name": "动漫图片和壁纸",
+              "url": "https://anime-pictures.net/",
+              "desc": "老牌二次元高清插画 / 壁纸图库 + 轻社区，自我定位是\"做最好的现代亚洲艺术收藏\"。"
+            },
+            {
+              "name": "Nekon",
+              "url": "https://nekon.app/",
+              "desc": "二次元插画聚合 + AI 搜图平台，页面自我定位\"次世代二次元涩图平台\"，底层数据从 Danbooru 同步，收录 700 万+ 张图，每张图带标题、来源、作者、标签全链路信息。"
+            },
+            {
+              "name": "惜染图库",
+              "url": "https://hefollo.com/",
+              "desc": "网友自建的免费壁纸 / 视频图库，运营 3～4 年，免登录、免费下载，主打高清壁纸 + 短视频素材。",
+              "links": [
+                {
+                  "text": "新界面",
+                  "url": "https://xiranimg.com/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "group_1795324684126",
+          "title": "美化",
+          "items": [
+            {
+              "name": "致美化",
+              "url": "https://zhutix.com/",
+              "desc": "国内老牌的 Windows 桌面美化资源 + 教程站，2014 年创办，标语就叫\"视觉美化研究平台\"，把主题、壁纸、图标、鼠标指针、Rainmeter 皮肤、Dock 工具这些散落各处的素材收在一处，每个资源都配详细安装教程。"
+            },
+            {
+              "name": "星尘幻梦",
+              "url": "https://xcdream.com/",
+              "desc": "杭州余杭云阶星幕文化创意工作室运营的二次元桌面美化 + 轻量化运维工具综合站，页面自己写明\"站点与软件目前全部免费、不设任何付费服务，为爱发电\"。"
+            },
+            {
+              "name": "枫の主题社",
+              "url": "https://winmoes.com/",
+              "desc": "二次元向的 Windows 桌面美化技术社区，2021 年 7 月成立，口号就是\"简洁好看的二次元主题社区\"，主打模块化可自定义而不是一键捆绑包。"
+            },
+            {
+              "name": "萌研社",
+              "url": "https://www.pcmoe.net/",
+              "desc": "国内老牌原创系统萌化作品交流平台，2011 年 10 月 1 日由「绯空研萌组」创办，口号“让世界萌起来”，吉祥物是睡眼惺忪的黑熊「熊熊君」，是国内系统萌化圈的元老级站点​ 。"
+            },
+            {
+              "name": "Rainmeter",
+              "url": "https://www.rainmeter.net/",
+              "desc": "开源免费的桌面挂件框架，2001 年发布至今一直走 GNU GPL v2 协议，把硬件占用表、时钟、天气、音频可视化这些自定义皮肤直接叠在桌面上显示。"
+            },
+            {
+              "name": "StartAllBack",
+              "url": "https://startallback.com/",
+              "desc": "Windows 11 用户改造原生 UI 的首选外壳增强工具，把被微软砍掉的经典交互一项项捡回来：开始菜单、任务栏、资源管理器、右键菜单全覆盖。"
+            },
+            {
+              "name": "BitFuns",
+              "url": "https://www.bitfuns.cn/",
+              "desc": "深圳黑白创想科技有限公司备案运营的 Windows 桌面美化工具导航站，粤ICP备2021046849号，2022 年过审。"
+            }
+          ]
         }
       ]
     }
