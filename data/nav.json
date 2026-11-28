@@ -1016,12 +1016,52 @@
         },
         {
           "id": "group_1795868096363",
-          "title": "工具箱",
+          "title": "工具",
           "items": [
             {
               "name": "图吧工具箱",
               "url": "https://www.tbtool.cn/",
               "desc": "一个开源免费、绿色免安装的硬件检测与跑分工具合集，主打装机验机、烤机测试和屏幕键盘检测。"
+            },
+            {
+              "name": "卡硬工具箱",
+              "url": "http://www.kbtool.cn/",
+              "desc": "一个免费绿色的硬件检测、跑分拷机、超频调校和系统优化工具合集，解压即用。"
+            },
+            {
+              "name": "AtlasOS",
+              "url": "https://atlasos.net/",
+              "desc": "一个开源透明的 Windows 11 优化改造项目，主打去广告、降遥测、砍后台、低延迟，面向电竞玩家和隐私敏感用户。"
+            },
+            {
+              "name": "Sordum",
+              "url": "https://www.sordum.org/",
+              "desc": "一个提供 Windows 系统小工具下载的免费软件站，主打权限控制、桌面图标管理、防火墙拦截、 hosts 编辑、UAC 跳过、Edge 屏蔽这类轻量化实用程序。"
+            },
+            {
+              "name": "TriSun Software",
+              "url": "https://www.trisunsoft.com/sc/",
+              "desc": "一个提供 WinExt 工具包、重复文件查找、系统清理优化、PDF 转换和邮件发送等 Windows 实用小工具的厂商站。"
+            },
+            {
+              "name": "NirSoft",
+              "url": "https://www.nirsoft.net/",
+              "desc": "Nir Sofer 个人维护的免费 Windows 小工具集合站，主打密码恢复、网络监控、系统信息、桌面辅助等绿色小程序。"
+            },
+            {
+              "name": "SoftwareOK",
+              "url": "https://www.softwareok.com/",
+              "desc": "一个发布免费 Windows 小程序的站点，收录 Q-Dir、DesktopOK、IsMyHdOK 等文件管理、桌面辅助、硬件测试与安全清理类绿色工具。"
+            },
+            {
+              "name": "PortableApps",
+              "url": "https://portableapps.com/",
+              "desc": "一个提供 1400+ 款绿色便携软件的平台，主打把常用软件装进 U 盘或云盘随身携带、即用即走，全程无广告。"
+            },
+            {
+              "name": "The Portable Freeware Collection",
+              "url": "https://www.portablefreeware.com/",
+              "desc": "一个收录真正免费、真正绿色便携 Windows 软件的目录站，每条都标注开源状态、最后更新和优缺点评测。"
             }
           ]
         }
