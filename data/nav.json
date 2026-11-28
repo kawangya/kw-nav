@@ -1272,6 +1272,50 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cat_1795867353539",
+      "title": "系统工具",
+      "groups": [
+        {
+          "id": "group_1795867381779",
+          "title": "微PE",
+          "items": [
+            {
+              "name": "微PE工具箱",
+              "url": "https://www.wepe.com.cn/",
+              "desc": "国内口碑最好的纯净版 Windows PE 维护工具之一，2015 年发布至今，主打免费、无广告、无捆绑，专门用来做 U 盘启动盘、装系统、救数据。"
+            }
+          ]
+        },
+        {
+          "id": "group_1795867400763",
+          "title": "系统镜像",
+          "items": [
+            {
+              "name": "微软官网",
+              "url": "https://www.microsoft.com/zh-cn/software-download/",
+              "desc": "微软官方原版系统和软件下载入口，重装系统、做安装 U 盘、下官方工具都走这里，是全网最干净、最不会被塞私货的源头。"
+            },
+            {
+              "name": "MSDN系统库",
+              "url": "https://www.xitongku.com/",
+              "desc": "第三方整理的微软原版系统镜像索引站，主打把散落在微软各处的 Windows / Office 原版 ISO 按版本梳理清楚，方便直接下。"
+            },
+            {
+              "name": "ITELLYOU",
+              "url": "https://next.itellyou.cn/",
+              "desc": "国内最老牌的原版软件索引站，2007 年开站至今十八年，纯个人性质维护，页面顶部明写\"从未有意标榜或冒充微软官方网站\"，只做原版镜像的信息收录 + 校验值展示，不托管文件本体、不给密钥、不做破解。",
+              "links": [
+                {
+                  "text": "旧站",
+                  "url": "https://next.itellyou.cn/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
