@@ -948,7 +948,7 @@
         },
         {
           "id": "group_1795867400763",
-          "title": "系统镜像",
+          "title": "原版系统镜像",
           "items": [
             {
               "name": "微软官网",
@@ -975,9 +975,15 @@
               "name": "HelloWindows",
               "url": "https://hellowindows.net/",
               "desc": "一个整理微软原版 Windows 全系 ISO 镜像、附带校验值的纯净下载站。"
-            },
+            }
+          ]
+        },
+        {
+          "id": "group_1795868278843",
+          "title": "三方系统镜像",
+          "items": [
             {
-              "name": "https://iwin11.cn/",
+              "name": "又要重装系统站",
               "url": "https://www.yyczxt.com/",
               "desc": "一个下载第三方精简版、优化版 Windows 和 PE 系统包的网站。"
             },
@@ -985,6 +991,27 @@
               "name": "iWin11",
               "url": "https://iwin11.cn/",
               "desc": "一个提供 Windows 11/10/7 精简优化版系统镜像下载，高速直链需赞助的站点。"
+            },
+            {
+              "name": "不忘初心系统博客",
+              "url": "https://www.pc528.net/",
+              "desc": "一个发布 Win10 / Win11 精简版、深度精简版和游戏版系统镜像的第三方下载站。"
+            },
+            {
+              "name": "顽石博客",
+              "url": "http://wsks.net/",
+              "desc": "一个发布 Win10 / Win11 / WinPE / Server 极速精简版系统镜像的第三方博客下载站。"
+            }
+          ]
+        },
+        {
+          "id": "group_1795868096363",
+          "title": "工具箱",
+          "items": [
+            {
+              "name": "图吧工具箱",
+              "url": "https://www.tbtool.cn/",
+              "desc": "一个开源免费、绿色免安装的硬件检测与跑分工具合集，主打装机验机、烤机测试和屏幕键盘检测。"
             }
           ]
         }
