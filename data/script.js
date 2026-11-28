@@ -629,8 +629,10 @@
   // ===== 多链接下拉 =====
   function getItemLinks(it) {
     const arr = [];
-    if (isUsableUrl(it.url)) arr.push({ text: it.name || '', url: it.url });
-    (it.links || []).forEach(l => { if (l && isUsableUrl(l.url)) arr.push({ text: l.text || '', url: l.url }); });
+    if (it.url) arr.push({ text: it.name || '', url: it.url, usable: isUsableUrl(it.url) });
+    (it.links || []).forEach(l => {
+      if (l && l.url) arr.push({ text: l.text || '', url: l.url, usable: isUsableUrl(l.url) });
+    });
     return arr;
   }
 
@@ -682,15 +684,32 @@
     dropdown.setAttribute('aria-label', item.name || '选择链接');
 
     links.forEach((l, i) => {
+      const usable = !!l.usable;
       const a = document.createElement('a');
-      a.className = 'inline-link';
-      a.href = l.url;
-      if (SETTINGS.openInNewTab) { a.target = '_blank'; a.rel = 'noopener'; }
+      a.className = 'inline-link' + (usable ? '' : ' inline-link-disabled');
+      a.href = usable ? l.url : '#';
+
+      if (usable && SETTINGS.openInNewTab) { a.target = '_blank'; a.rel = 'noopener'; }
+
+      if (!usable) {
+        a.setAttribute('aria-disabled', 'true');
+        a.title = '该链接暂未提供，点击不会跳转';
+      }
+
       const label = i === 0 ? (item.name || '主链接') : (l.text || '链接');
       let htmlStr = '<span class="inline-link-text"><span class="inline-link-inner">' + esc(label) + '</span></span>';
       if (i === 0) htmlStr += '<span class="inline-link-badge">主</span>';
       a.innerHTML = htmlStr;
-      a.addEventListener('click', () => closeInlineDropdown());
+
+      a.addEventListener('click', e => {
+        if (!usable) {
+          e.preventDefault();   // 阻止 href="#" 滚顶，保留这一步
+          showToast('该链接暂未提供');
+          return;
+        }
+        closeInlineDropdown();
+      });
+
       dropdown.appendChild(a);
     });
 
@@ -1078,9 +1097,11 @@
           baseClass: 'nav-ico', imgClass: 'nav-ico-img', fallbackLetter: '链'
         });
         const allLinks = getItemLinks(it);
-        const primaryUrl = allLinks[0] ? allLinks[0].url : '';
+        const usableLinks = allLinks.filter(l => l.usable);
+        const primaryUrl = usableLinks.length ? usableLinks[0].url : '';
         const noLink = !primaryUrl;
-        const multiLinks = SETTINGS.enableMultiLinks && allLinks.length > 1;
+        // 多链接判断用全量链接（含 #），但至少有一条可用，避免全 # 卡片弹出空壳下拉
+        const multiLinks = SETTINGS.enableMultiLinks && allLinks.length > 1 && usableLinks.length > 0;
         let cardHref, cardAttrs;
         if (multiLinks) { cardHref = 'javascript:void(0)'; cardAttrs = 'data-multi="true" role="button" tabindex="0" aria-haspopup="menu" '; }
         else if (noLink) { cardHref = 'javascript:void(0)'; cardAttrs = 'data-disabled="true" aria-disabled="true" tabindex="0" '; }
