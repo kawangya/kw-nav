@@ -943,6 +943,16 @@
               "name": "微PE工具箱",
               "url": "https://www.wepe.com.cn/",
               "desc": "国内口碑最好的纯净版 Windows PE 维护工具之一，2015 年发布至今，主打免费、无广告、无捆绑，专门用来做 U 盘启动盘、装系统、救数据。"
+            },
+            {
+              "name": "FirPE",
+              "url": "https://firpe.cn/",
+              "desc": "一个主打年轻人使用的第三方 WinPE 维护系统站，提供 PE 工具箱、一键装机和系统重装教程。"
+            },
+            {
+              "name": "Ventoy",
+              "url": "https://www.ventoy.net/",
+              "desc": "一个把 U 盘或移动硬盘变成多镜像启动盘的开源工具，直接把 ISO/WIM/IMG/VHD/EFI 文件拷进去就能选择启动。"
             }
           ]
         },
