@@ -1044,6 +1044,11 @@
               "desc": "一个提供 WinExt 工具包、重复文件查找、系统清理优化、PDF 转换和邮件发送等 Windows 实用小工具的厂商站。"
             },
             {
+              "name": "PortableApps",
+              "url": "https://portableapps.com/",
+              "desc": "一个提供 1400+ 款绿色便携软件的平台，主打把常用软件装进 U 盘或云盘随身携带、即用即走，全程无广告。"
+            },
+            {
               "name": "NirSoft",
               "url": "https://www.nirsoft.net/",
               "desc": "Nir Sofer 个人维护的免费 Windows 小工具集合站，主打密码恢复、网络监控、系统信息、桌面辅助等绿色小程序。"
@@ -1052,11 +1057,6 @@
               "name": "SoftwareOK",
               "url": "https://www.softwareok.com/",
               "desc": "一个发布免费 Windows 小程序的站点，收录 Q-Dir、DesktopOK、IsMyHdOK 等文件管理、桌面辅助、硬件测试与安全清理类绿色工具。"
-            },
-            {
-              "name": "PortableApps",
-              "url": "https://portableapps.com/",
-              "desc": "一个提供 1400+ 款绿色便携软件的平台，主打把常用软件装进 U 盘或云盘随身携带、即用即走，全程无广告。"
             },
             {
               "name": "The Portable Freeware Collection",
