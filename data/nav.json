@@ -523,6 +523,27 @@
           ]
         },
         {
+          "id": "group_1795872180249",
+          "title": "游戏工具",
+          "items": [
+            {
+              "name": "游戏加加",
+              "url": "https://gamepp.com/",
+              "desc": "成都格姆皮皮科技做的 Windows 游戏工具，一句话就是打游戏时能看帧数和温度、能跑分测配置、还能一键调画质滤镜。"
+            },
+            {
+              "name": "Watt Toolkit",
+              "url": "https://steampp.net/",
+              "desc": "一个开源跨平台的 Steam 工具箱，主打网络加速、多账号切换、本地令牌、库存/成就管理，Windows / macOS / iOS / Android 多端同步令牌和账号数据。"
+            },
+            {
+              "name": "听宇网",
+              "url": "http://www.teandy.com/",
+              "desc": "B 站 UP 主听宇 Teandy 自建的个人游戏干货站，主打《方舟：生存进化》全中文数据工具，含驯服计算器、资源分布图、神器/宝箱/笔记坐标、代码指令表和全生物索引 。"
+            }
+          ]
+        },
+        {
           "id": "group_1793855838218",
           "title": "模组社区",
           "items": [
