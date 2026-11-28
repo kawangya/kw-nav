@@ -871,6 +871,11 @@
               "desc": "二次元插画聚合 + AI 搜图平台，页面自我定位\"次世代二次元涩图平台\"，底层数据从 Danbooru 同步，收录 700 万+ 张图，每张图带标题、来源、作者、标签全链路信息。"
             },
             {
+              "name": "哲风壁纸",
+              "url": "https://haowallpaper.com/",
+              "desc": "一个4K-8K 高清壁纸资源站 + Win/Mac 桌面美化客户端的双料平台，网页端壁纸免费下载，客户端负责动态壁纸、桌面组件、任务栏 UI 和定时切换，两端数据互通。"
+            },
+            {
               "name": "惜染图库",
               "url": "https://hefollo.com/",
               "desc": "网友自建的免费壁纸 / 视频图库，运营 3～4 年，免登录、免费下载，主打高清壁纸 + 短视频素材。",
@@ -880,6 +885,11 @@
                   "url": "https://xiranimg.com/"
                 }
               ]
+            },
+            {
+              "name": "彼岸图网",
+              "url": "https://pic.netbian.com/",
+              "desc": "一个主打 4K/8K 超清壁纸的免费图库站，覆盖风景、动漫、游戏、人物、带鱼屏、手机等分类，每日更新原创资源。"
             }
           ]
         },
@@ -921,6 +931,11 @@
               "name": "BitFuns",
               "url": "https://www.bitfuns.cn/",
               "desc": "深圳黑白创想科技有限公司备案运营的 Windows 桌面美化工具导航站，粤ICP备2021046849号，2022 年过审。"
+            },
+            {
+              "name": "Rectify11",
+              "url": "https://rectify11.net/",
+              "desc": "一个给 Windows 11 做界面一致性改造的第三方美化工具，主打全黑深色主题、统一图标、重做控制面板、改进右键菜单和 MicaForEveryone 透明效果。"
             }
           ]
         },
@@ -1168,6 +1183,11 @@
               "name": "AtlasOS",
               "url": "https://atlasos.net/",
               "desc": "一个开源透明的 Windows 11 优化改造项目，主打去广告、降遥测、砍后台、低延迟，面向电竞玩家和隐私敏感用户。"
+            },
+            {
+              "name": "ReviOS",
+              "url": "https://www.revi.cc/",
+              "desc": "Revision 团队从 2019 年维护至今的 Windows 系统级改造项目，采用开源 Playbook + AME Wizard​ 的分发方式，主打去遥测、砍臃肿、降延迟，是目前 AtlasOS 最直接的对标选手。"
             },
             {
               "name": "Sordum",
