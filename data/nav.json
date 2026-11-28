@@ -1015,8 +1015,85 @@
           ]
         },
         {
+          "id": "group_1795869760234",
+          "title": "激活工具",
+          "items": [
+            {
+              "name": "HEU KMS Activator",
+              "url": "https://github.com/zbezj/HEU_KMS_Activator",
+              "desc": "国内开发者 zbezj 维护的 Windows / Office 激活原理研究类开源项目，托管在 GitHub，主打单文件绿色、离线可用的多模式激活方案。"
+            },
+            {
+              "name": "CMWTAT Digital Edition",
+              "url": "https://github.com/TGSAN/CMWTAT_Digital_Edition",
+              "desc": "一个用 C# 编写的 Windows 10/11 数字许可证激活开源项目，主打通过数字权利方式激活系统。"
+            },
+            {
+              "name": "MAS",
+              "url": "https://massgrave.dev/",
+              "desc": "一个开源的 Windows / Office 激活脚本合集，内置 HWID、Ohook、TSforge、Online KMS 四种方式和排错工具。"
+            },
+            {
+              "name": "KMS.CX",
+              "url": "https://kms.cx/",
+              "desc": "一个提供 Windows / Office 一键批量激活服务的第三方 KMS 网站，支持 Win 11/10/Server 与 Office 2024/2021/2019 等版本。"
+            },
+            {
+              "name": "小爱共享密钥",
+              "url": "https://key.aihao.cc/",
+              "desc": "爱好论坛自动提取、汇总 Windows / Office / Server 批量授权密钥并在线检测的共享页。"
+            }
+          ]
+        },
+        {
+          "id": "group_1795870289378",
+          "title": "驱动工具",
+          "items": [
+            {
+              "name": "驱动总裁官网",
+              "url": "https://www.sysceo.com/",
+              "desc": "统总裁旗下的 Windows 工具矩阵站，主打驱动在线/离线安装，附带 C 盘清理、打印机修复、软件魔盒和魔搜工具箱等系统维护工具。"
+            },
+            {
+              "name": "AMD驱动",
+              "url": "https://www.amd.com/zh-cn/support/download/drivers.html",
+              "desc": "AMD 官方驱动下载页，可自动检测并安装 Radeon 显卡和锐龙芯片组驱动，支持 Windows 10/11 及部分 Linux 系统。"
+            },
+            {
+              "name": "英伟达驱动",
+              "url": "https://www.nvidia.cn/drivers/",
+              "desc": "NVIDIA 官方驱动下载页，可按显卡型号和系统筛选 Game Ready、Studio、生产分支或新特性分支驱动。"
+            },
+            {
+              "name": "英特尔驱动",
+              "url": "https://www.intel.cn/content/www/cn/zh/download-center/home.html",
+              "desc": "英特尔官方驱动下载中心，可下载英特尔硬件的驱动、BIOS、固件、补丁和官方工具，并支持自动识别设备更新芯片组 INF。"
+            },
+            {
+              "name": "华硕官网",
+              "url": "https://w3.asus.com.cn/",
+              "desc": "中国大陆官方总入口，可浏览笔记本、主板、显卡、显示器、路由器等产品线，并进入下载中心、维修查询、MyASUS 和商城等服务。"
+            },
+            {
+              "name": "联想官网",
+              "url": "https://www.lenovo.com.cn/",
+              "desc": "中国大陆官方总入口，覆盖小新、拯救者、ThinkPad、平板手机、外设、服务器及企业/政教方案，并提供驱动下载、保修查询和售后维修等服务。"
+            },
+            {
+              "name": "打印机驱动网",
+              "url": "https://www.dyjqd.com/",
+              "desc": "一个按品牌和型号收录惠普、佳能、爱普生、兄弟等打印机驱动的第三方下载站。"
+            }
+          ]
+        },
+        {
+          "id": "group_1795870317577",
+          "title": "清理工具",
+          "items": []
+        },
+        {
           "id": "group_1795868096363",
-          "title": "工具",
+          "title": "工具大全",
           "items": [
             {
               "name": "图吧工具箱",
