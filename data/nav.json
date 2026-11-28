@@ -1087,6 +1087,33 @@
           ]
         },
         {
+          "id": "group_1795871746745",
+          "title": "杀毒工具",
+          "items": [
+            {
+              "name": "卡巴斯基",
+              "url": "https://www.kaspersky.com.cn/",
+              "desc": "卡巴斯基中国官网是面向家庭和企业提供反病毒、隐私保护、AI 诈骗防御及 EDR/XDR 一站式网络安全方案的官方平台，覆盖 Windows、macOS、Android、iOS 全平台。",
+              "links": [
+                {
+                  "text": "卡巴斯基病毒清除工具",
+                  "url": "https://www.kaspersky.com.cn/downloads/free-virus-removal-tool"
+                }
+              ]
+            },
+            {
+              "name": "火绒安全",
+              "url": "https://huorong.cn/",
+              "desc": "国产免费终端防护软件的官方入口，主打本地引擎查杀、系统防护、网络防火墙和广告弹窗拦截，个人版 6.0 免费，支持 X86 与 ARM 双架构。"
+            },
+            {
+              "name": "Malwarebytes",
+              "url": "https://www.malwarebytes.com/",
+              "desc": "一款主打反恶意软件 + 防诈骗 + 隐私保护的一体化安全套件，免费版可做按需病毒/PUP 扫描，付费版加入实时防护、VPN 和身份盗窃监控。"
+            }
+          ]
+        },
+        {
           "id": "group_1795870317577",
           "title": "清理工具",
           "items": [
