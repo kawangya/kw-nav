@@ -1089,11 +1089,22 @@
         {
           "id": "group_1795870317577",
           "title": "清理工具",
-          "items": []
+          "items": [
+            {
+              "name": "Geek Uninstaller",
+              "url": "https://geekuninstaller.com/",
+              "desc": "一款免费、单文件便携的 Windows 卸载工具，主打深度清理残留文件、强制卸载顽固程序和批量卸载 Microsoft Store 应用。"
+            },
+            {
+              "name": "HiBitSoftware",
+              "url": "https://www.hibitsoft.ir/",
+              "desc": "HiBit Uninstaller 开发商的官方主站，同域下收录卸载器、启动项管理、系统信息三款免费 Windows 小工具，主打小巧、绿色、无广告。"
+            }
+          ]
         },
         {
           "id": "group_1795868096363",
-          "title": "工具大全",
+          "title": "其他工具",
           "items": [
             {
               "name": "图吧工具箱",
