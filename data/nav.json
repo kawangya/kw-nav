@@ -198,6 +198,11 @@
               "name": "MinecraftMaps",
               "url": "https://www.minecraftmaps.com/",
               "desc": "老牌 MC 自定义地图库，提供冒险、跑酷、生存、解谜、恐怖等地图免费下载，支持 Java 版和基岩版。"
+            },
+            {
+              "name": "9Minecraft",
+              "url": "https://www.9minecraft.net/",
+              "desc": "非官方的 Minecraft 资源聚合站，2012 年运营至今，把 Java 版和基岩版能折腾的东西几乎全收进了同一个站里——不是单一模组库，是一个\"大而全\"的资源仓库。"
             }
           ]
         },
