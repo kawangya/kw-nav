@@ -341,5 +341,88 @@
         "url": "https://mp.weixin.qq.com/s/fXPEWOPiUw_QUg8_We6URA"
       }
     ]
+  },
+  {
+    "tag": "知识",
+    "title": "MC 新手开服教程",
+    "excerpt": "提供两种联机方案：本地开服 + 穿透（适合愿意折腾的玩家），或简幻欢云端一键开服（纯小白福音，签到即可白嫖）。",
+    "sections": [
+      {
+        "type": "text",
+        "text": "教大家两种常见的 MC（Java版）开服联机方法。如果你的电脑配置不错且愿意折腾，选 **方案一**；如果你不想让电脑长期挂机，直接看文末的 **方案二**。"
+      },
+      
+      { "type": "h2", "title": "方案一：本地开服 + SakuraFrp 穿透" },
+      {
+        "type": "text",
+        "title": "1. 新手必读：服务器类型区分",
+        "text": "在下载服务端之前，请先确认你需要哪种类型的服务器，它们的核心区别如下："
+      },
+      {
+        "type": "kv",
+        "items": [
+          { "label": "原版服", "value": "纯净体验，无任何修改", "note": "不能加任何模组或插件。代表端：**Vanilla**。" },
+          { "label": "插件服", "value": "在游戏外加辅助功能", "note": "可加领地、经济等插件，**玩家进服无需下载任何东西**。代表端：**Paper**、Purpur。" },
+          { "label": "模组服", "value": "改变游戏核心玩法", "note": "可加工业等模组，**玩家必须下载一模一样的模组才能进服**。代表端：**Fabric**、Forge、NeoForge。" }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "2. 准备工作与下载",
+        "text": "先在 [SakuraFrp 下载页](https://www.natfrp.com/tunnel/download) 下载 Windows 启动器并安装（需 1 元实名）。接着根据你刚才确定的类型，去对应官网下载服务端："
+      },
+      {
+        "type": "kv",
+        "items": [
+          { "label": "原版", "value": "[minecraft.net](https://www.minecraft.net/en-us/download/server)", "note": "最基础。**下载即 jar**。" },
+          { "label": "Paper", "value": "[papermc.io](https://papermc.io/downloads/paper)", "note": "优化性能、支持插件。**下载即 jar**。" },
+          { "label": "Fabric", "value": "[fabricmc.net](https://fabricmc.net/use/server/)", "note": "轻量模组。**下载即 jar**。" },
+          { "label": "Forge", "value": "[minecraftforge.net](https://files.minecraftforge.net/)", "note": "老牌模组。下载的是**安装器**，需先运行生成服务端。" },
+          { "label": "NeoForge", "value": "[neoforged.net](https://projects.neoforged.net/neoforged/neoforge)", "note": "Forge 分支。**下载即 jar**。" },
+          { "label": "Purpur", "value": "[purpurmc.org](https://purpurmc.org/downloads)", "note": "高可配置。**下载即 jar**。" }
+        ]
+      },
+      {
+        "type": "num",
+        "title": "3. 配置启动脚本",
+        "items": [
+          "把服务端 jar 放进空文件夹，重命名为 `server.jar`。",
+          "新建文本文档，重命名为 `start.bat`（注意后缀改为 .bat）。右键选择“编辑”，将下方代码框中的全部内容复制并保存。"
+        ]
+      },
+      {
+        "type": "code",
+        "title": "start.bat",
+        "text": ":: 关闭命令回显，让界面更清爽\n@echo off\n:: 核心代码：锁定当前目录，防止路径报错\ncd /d %~dp0\n:: 分配 1G-4G 内存启动服务端（可自行修改数值）\njava -Xms1G -Xmx4G -jar server.jar nogui\n:: 防止服务端崩溃时窗口秒退，方便查看日志\npause"
+      },
+      {
+        "type": "num",
+        "title": "4. 启动与联机",
+        "items": [
+          "双击 `start.bat`，首次会生成 `eula.txt` 并退出。打开它，将 `eula=false` 改为 **`eula=true`**。",
+          "再次双击，看到日志出现 `Done` 即成功。进游戏输入 `127.0.0.1` 测试。",
+          "在 `server.properties` 中，把 **`online-mode`** 改为 `false`（朋友用离线账号必须改）。",
+          "**⚠️ 关服警告**：千万别直接点 X 关窗口！必须在黑框里输入 `stop` 回车，等待存档保存。",
+          "打开 SakuraFrp，创建隧道（选 TCP，IP 填 `127.0.0.1`，端口 `25565`），启动后把生成的公网地址发给朋友即可。"
+        ]
+      },
+
+      { "type": "h2", "title": "方案二：简幻欢（一键云端开服）" },
+      {
+        "type": "text",
+        "title": "纯小白福音",
+        "text": "如果你不想搞穿透、不想学代码，也不想玩的时候一直开着电脑，强烈推荐使用 **简幻欢（Simpfun）**。\n\n这是一个稳定运营多年的公益开服平台，最大亮点是**每日签到答题送 50 积分，即可白嫖 4核16G 的高配服务器**。不仅无需本地挂机，还自带三线 BGP 低延迟和自动备份，开服极其省心。"
+      },
+      {
+        "type": "num",
+        "title": "开服步骤",
+        "items": [
+          "点击我的邀请链接注册（可额外获得积分奖励）：[点击加入简幻欢](https://simpfun.cn/auth?type=register&code=311793362)",
+          "支付 1 元实名认证，并前往微信“简幻欢”小程序完成每日签到领积分。",
+          "在网页控制台点击新建实例，选择 50 积分档位，挑好想玩的版本（Paper/Fabric等）一键创建。",
+          "进入面板点击启动，拿到连接地址发给朋友，直接开玩！"
+        ]
+      }
+    ]
   }
 ]

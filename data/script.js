@@ -18,28 +18,27 @@
 
   // 颜色映射表（更符合直觉的色彩分配）
   const TAG_CLASS_MAP = {
-    '知识': 'tag-blue', '科普': 'tag-blue',        // 知识 -> 蓝色
-    '教程': 'tag-indigo', '指南': 'tag-indigo',    // 教程 -> 靛蓝
-    '工具': 'tag-cyan', '软件': 'tag-cyan',        // 工具 -> 青色（科技感）
-    '社群': 'tag-purple', '交流': 'tag-purple',    // 社群 -> 紫色
-    '福利': 'tag-green', '活动': 'tag-green',      // 福利 -> 绿色
-    '公告': 'tag-red', '重要': 'tag-red',          // 公告 -> 红色
-    '推荐': 'tag-orange', '日常': 'tag-orange',    // 推荐 -> 橘色
-    '资源': 'tag-brown', '代发': 'tag-yellow',     // 资源 -> 灰棕
-    '闲聊': 'tag-pink', '杂谈': 'tag-pink'         // 闲聊 -> 粉色
+    '知识': 'tag-blue', '科普': 'tag-blue',
+    '教程': 'tag-indigo', '指南': 'tag-indigo',
+    '工具': 'tag-cyan', '软件': 'tag-cyan',
+    '社群': 'tag-purple', '交流': 'tag-purple',
+    '福利': 'tag-green', '活动': 'tag-green',
+    '公告': 'tag-red', '重要': 'tag-red',
+    '推荐': 'tag-orange', '日常': 'tag-orange',
+    '资源': 'tag-brown', '代发': 'tag-yellow',
+    '闲聊': 'tag-pink', '杂谈': 'tag-pink'
   };
   const DEFAULT_TAG_CLASSES = [
-    'tag-yellow', 'tag-green', 'tag-purple', 'tag-blue', 'tag-indigo', 
+    'tag-yellow', 'tag-green', 'tag-purple', 'tag-blue', 'tag-indigo',
     'tag-pink', 'tag-orange', 'tag-red', 'tag-cyan', 'tag-brown'
   ];
 
   // 核心方法：自动计算标签颜色
   function getTagClass(tag, userClass) {
-    if (userClass) return userClass; // 如果手写了 tagClass，优先使用
+    if (userClass) return userClass;
     if (!tag) return '';
-    if (TAG_CLASS_MAP[tag]) return TAG_CLASS_MAP[tag]; // 命中关键词则使用固定颜色
-    
-    // 没命中的新标签，根据字数计算哈希，随机分配一个固定颜色
+    if (TAG_CLASS_MAP[tag]) return TAG_CLASS_MAP[tag];
+
     let hash = 0;
     for (let i = 0; i < tag.length; i++) hash += tag.charCodeAt(i);
     return DEFAULT_TAG_CLASSES[hash % DEFAULT_TAG_CLASSES.length];
@@ -168,18 +167,18 @@
     return safe.replace(new RegExp('(' + qq + ')', 'gi'), '<mark>$1</mark>');
   }
 
-  // 极简 Markdown 解析器（已支持 mailto 等协议，并增加防注入处理）
+  // 极简 Markdown 解析器
   function parseMarkdown(text) {
     if (!text) return '';
     let html = esc(text);
-    
+
     html = html.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (match, label, url) => {
-      if (/^javascript:/i.test(url)) return match; // 拦截危险协议
+      if (/^javascript:/i.test(url)) return match;
       const isExternal = /^https?:\/\//i.test(url);
       const target = isExternal ? ' target="_blank" rel="noopener"' : '';
       return `<a href="${url}"${target}>${label}</a>`;
     });
-    
+
     html = html.replace(/\*\*([^\*]+)\*\*/g, '<strong>$1</strong>');
     html = html.replace(/`([^`]+)`/g, '<code>$1</code>');
     return html;
@@ -237,7 +236,7 @@
     document.body.style.paddingRight = '';
   }
 
-  // ===== 图标（卡片 / 友站共用） =====
+  // ===== 图标 =====
   function buildIconParts(opts) {
     const { name, icon, url, color, letter, baseClass, imgClass, fallbackLetter } = opts;
     const firstLetter = letter || (name ? name.charAt(0).toUpperCase() : (fallbackLetter || '链'));
@@ -247,7 +246,7 @@
 
     let iconUrl = icon, iconDomain = '';
     if (!iconUrl && isUsableUrl(url)) {
-      try { iconDomain = new URL(url).hostname; } catch (e) {}
+      try { iconDomain = new URL(url).hostname; } catch (e) { }
     }
     const hasIcon = !!iconUrl || !!iconDomain;
     const icoClass = hasIcon && imgClass ? baseClass + ' ' + imgClass : baseClass;
@@ -325,11 +324,11 @@
         };
         reader.readAsDataURL(blob);
       });
-      try { localStorage.setItem(cacheKey, JSON.stringify({ data: base64data, time: Date.now() })); } catch (e) {}
+      try { localStorage.setItem(cacheKey, JSON.stringify({ data: base64data, time: Date.now() })); } catch (e) { }
       img.src = base64data;
     } catch (e) {
       if (timer) clearTimeout(timer);
-      try { localStorage.setItem(cacheKey, JSON.stringify({ data: 'FAILED', time: Date.now() })); } catch (err) {}
+      try { localStorage.setItem(cacheKey, JSON.stringify({ data: 'FAILED', time: Date.now() })); } catch (err) { }
       fallbackToLetter(img);
     }
   }
@@ -589,7 +588,7 @@
     if (fontsReadyBound) return;
     fontsReadyBound = true;
     if (document.fonts && document.fonts.ready) {
-      document.fonts.ready.then(measureCardTruncation).catch(() => {});
+      document.fonts.ready.then(measureCardTruncation).catch(() => { });
     }
   }
 
@@ -703,7 +702,7 @@
 
       a.addEventListener('click', e => {
         if (!usable) {
-          e.preventDefault();   // 阻止 href="#" 滚顶，保留这一步
+          e.preventDefault();
           showToast('该链接暂未提供');
           return;
         }
@@ -1100,7 +1099,6 @@
         const usableLinks = allLinks.filter(l => l.usable);
         const primaryUrl = usableLinks.length ? usableLinks[0].url : '';
         const noLink = !primaryUrl;
-        // 多链接判断用全量链接（含 #），但至少有一条可用，避免全 # 卡片弹出空壳下拉
         const multiLinks = SETTINGS.enableMultiLinks && allLinks.length > 1 && usableLinks.length > 0;
         let cardHref, cardAttrs;
         if (multiLinks) { cardHref = 'javascript:void(0)'; cardAttrs = 'data-multi="true" role="button" tabindex="0" aria-haspopup="menu" '; }
@@ -1169,7 +1167,7 @@
     bindFontsReadyMeasure();
   }
 
-  // ===== 空状态（避免内联 onclick） =====
+  // ===== 空状态 =====
   const EXT_SEARCH = {
     google: q => 'https://www.google.com/search?q=' + q,
     duckduckgo: q => 'https://duckduckgo.com/?q=' + q,
@@ -1265,8 +1263,7 @@
     if (barIndex >= pinned.length) barIndex = 0;
     const n = pinned[barIndex];
     noticeBar.hidden = false;
-    
-    // 处理无标签的情况
+
     if (n.tag) {
       barTag.textContent = n.tag;
       barTag.className = ('bar-tag ' + getTagClass(n.tag, n.tagClass)).trim();
@@ -1274,8 +1271,8 @@
       barTag.textContent = '置顶';
       barTag.className = 'bar-tag bar-tag-pin';
     }
-    barTag.hidden = false; 
-    
+    barTag.hidden = false;
+
     barText.textContent = n.title || '';
     barText.title = n.title || '';
     barText.onclick = () => { if (n.noModal && n.links && n.links.length) openExternal(n.links[0].url); else openModal(n); };
@@ -1352,7 +1349,6 @@
         pin.textContent = '置顶';
         meta.appendChild(pin);
       }
-      // 处理无标签的情况
       if (n.tag) {
         const tagEl = document.createElement('span');
         tagEl.className = ('tag ' + getTagClass(n.tag, n.tagClass)).trim();
@@ -1376,11 +1372,27 @@
     noticeListEl.classList.add('fade-in-content');
   }
 
+  // 兼容旧浏览器 / 非 HTTPS 环境下的剪贴板复制
+  function legacyCopy(text) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
   // ===== 公告弹窗 =====
   function renderStructuredBody(sections) {
     const frag = document.createDocumentFragment();
     sections.forEach(sec => {
-      // ===== 新增：渲染大标题 =====
+      // 渲染大标题
       if (sec.type === 'h2') {
         const h2 = document.createElement('h2');
         h2.className = 'section-h2';
@@ -1388,17 +1400,17 @@
         frag.appendChild(h2);
         return;
       }
-      // ============================
 
       const wrap = document.createElement('div');
       wrap.className = 'section';
-      // ... 下面保持原样
-      if (sec.title) {
+
+      if (sec.title && sec.type !== 'code') {
         const h = document.createElement('h3');
         h.className = 'section-title';
         h.textContent = sec.title;
         wrap.appendChild(h);
       }
+
       if (sec.type === 'image') {
         const fig = document.createElement('figure');
         fig.className = 'section-figure';
@@ -1446,7 +1458,7 @@
           if (it.note) {
             const note = document.createElement('span');
             note.className = 'kv-note';
-            note.innerHTML = parseMarkdown(it.note || ''); // <--- 改成 innerHTML
+            note.innerHTML = parseMarkdown(it.note || '');
             value.appendChild(note);
           }
           li.appendChild(label); li.appendChild(value); ul.appendChild(li);
@@ -1466,6 +1478,59 @@
         p.className = 'section-text';
         p.innerHTML = parseMarkdown(sec.text || '');
         wrap.appendChild(p);
+      } else if (sec.type === 'code') {
+        const box = document.createElement('div');
+        box.className = 'code-box';
+
+        const pre = document.createElement('pre');
+        pre.className = 'code-block';
+        const code = document.createElement('code');
+        code.textContent = sec.text || '';
+        pre.appendChild(code);
+
+        const head = document.createElement('div');
+        head.className = 'code-head';
+
+        const titleEl = document.createElement('span');
+        titleEl.className = 'code-title';
+        titleEl.textContent = sec.title || '';
+        head.appendChild(titleEl);
+
+        const copyBtn = document.createElement('button');
+        copyBtn.type = 'button';
+        copyBtn.className = 'code-copy';
+        copyBtn.setAttribute('aria-label', '复制代码');
+        copyBtn.title = '复制代码';
+        copyBtn.innerHTML =
+          '<svg class="ico-copy" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+          '<rect x="9" y="9" width="11" height="11" rx="2"/>' +
+          '<path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>' +
+          '</svg>' +
+          '<svg class="ico-check" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+          '<path d="M20 6L9 17l-5-5"/>' +
+          '</svg>';
+        copyBtn.addEventListener('click', () => {
+          const text = code.textContent || '';
+          const done = () => {
+            copyBtn.classList.add('copied');
+            copyBtn.title = '已复制';
+            showToast('已复制代码');
+            setTimeout(() => {
+              copyBtn.classList.remove('copied');
+              copyBtn.title = '复制代码';
+            }, 1600);
+          };
+          const fail = () => showToast('复制失败，请手动选择复制', true);
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done, () => { legacyCopy(text) ? done() : fail(); });
+          } else {
+            legacyCopy(text) ? done() : fail();
+          }
+        });
+        head.appendChild(copyBtn);
+        box.appendChild(head);
+        box.appendChild(pre);
+        wrap.appendChild(box);
       }
       frag.appendChild(wrap);
     });
@@ -1484,10 +1549,10 @@
     }
     modalBody.scrollTop = 0;
     guardImgs(modalBody);
-    
+
     modalActions.innerHTML = '';
     const links = n.links || [];
-    
+
     // 先插入次要按钮（排左侧，浅色 ghost）
     for (let i = 1; i < links.length; i++) {
       const link = links[i];
@@ -1498,7 +1563,7 @@
       if (link.url && link.url !== '#') { a.target = '_blank'; a.rel = 'noopener'; }
       modalActions.appendChild(a);
     }
-    
+
     // 最后插入主按钮（排右侧，深色主按钮）
     if (links.length > 0) {
       const link = links[0];
@@ -1509,7 +1574,7 @@
       if (link.url && link.url !== '#') { a.target = '_blank'; a.rel = 'noopener'; }
       modalActions.appendChild(a);
     }
-    
+
     modalActions.hidden = links.length === 0;
     lastFocused = document.activeElement;
     modalMask.classList.add('show');
@@ -1726,17 +1791,17 @@
 
   function setFollowSystem(on) {
     if (on) {
-      try { localStorage.setItem('site.theme', 'system'); } catch (e) {}
+      try { localStorage.setItem('site.theme', 'system'); } catch (e) { }
       document.documentElement.dataset.theme = MQ.dark.matches ? 'dark' : 'light';
     } else {
-      try { localStorage.setItem('site.theme', document.documentElement.dataset.theme || 'light'); } catch (e) {}
+      try { localStorage.setItem('site.theme', document.documentElement.dataset.theme || 'light'); } catch (e) { }
     }
   }
 
   themeBtn.addEventListener('click', () => {
     const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
     document.documentElement.dataset.theme = next;
-    try { localStorage.setItem('site.theme', next); } catch (e) {}
+    try { localStorage.setItem('site.theme', next); } catch (e) { }
     syncSettingsUI();
   });
 
@@ -1761,7 +1826,7 @@
   // ===== 设置导入导出 =====
   function exportSettings() {
     let themeVal = 'system';
-    try { themeVal = localStorage.getItem('site.theme') || 'system'; } catch (e) {}
+    try { themeVal = localStorage.getItem('site.theme') || 'system'; } catch (e) { }
     const safeSettings = Object.assign({}, SETTINGS);
     delete safeSettings.ghOwner; delete safeSettings.ghRepo; delete safeSettings.ghPath; delete safeSettings.ghToken; delete safeSettings.editMode;
     const data = { version: 1, exportedAt: new Date().toISOString(), theme: themeVal, settings: safeSettings };
@@ -1801,10 +1866,10 @@
         SETTINGS = merged;
         saveSettings();
         if (incomingTheme === 'system') {
-          try { localStorage.setItem('site.theme', 'system'); } catch (err) {}
+          try { localStorage.setItem('site.theme', 'system'); } catch (err) { }
           document.documentElement.dataset.theme = MQ.dark.matches ? 'dark' : 'light';
         } else if (incomingTheme === 'light' || incomingTheme === 'dark') {
-          try { localStorage.setItem('site.theme', incomingTheme); } catch (err) {}
+          try { localStorage.setItem('site.theme', incomingTheme); } catch (err) { }
           document.documentElement.dataset.theme = incomingTheme;
         }
         applySettings(); syncSettingsUI();
