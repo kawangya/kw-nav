@@ -1435,7 +1435,7 @@
           if (it.note) {
             const note = document.createElement('span');
             note.className = 'kv-note';
-            note.textContent = it.note;
+            note.innerHTML = parseMarkdown(it.note || ''); // <--- 改成 innerHTML
             value.appendChild(note);
           }
           li.appendChild(label); li.appendChild(value); ul.appendChild(li);
