@@ -439,11 +439,17 @@
     if (!lightbox) return;
     lightbox.classList.remove('show');
     lightbox.setAttribute('aria-hidden', 'true');
-    lightboxImg.removeAttribute('src');
     resetLightboxTransform();
+    
+    // 延迟 250 毫秒清除 src，等待淡出动画结束，防止 alt 文字闪现
+    setTimeout(() => {
+      if (!lightbox.classList.contains('show')) {
+        lightboxImg.removeAttribute('src');
+      }
+    }, 250);
+
     if (!modalMask.classList.contains('show')) unlockBodyScroll();
   }
-
   if (lightbox) {
     if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
     lightbox.addEventListener('click', e => {
