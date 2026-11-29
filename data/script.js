@@ -1380,8 +1380,19 @@
   function renderStructuredBody(sections) {
     const frag = document.createDocumentFragment();
     sections.forEach(sec => {
+      // ===== 新增：渲染大标题 =====
+      if (sec.type === 'h2') {
+        const h2 = document.createElement('h2');
+        h2.className = 'section-h2';
+        h2.textContent = sec.title || sec.text || '';
+        frag.appendChild(h2);
+        return;
+      }
+      // ============================
+
       const wrap = document.createElement('div');
       wrap.className = 'section';
+      // ... 下面保持原样
       if (sec.title) {
         const h = document.createElement('h3');
         h.className = 'section-title';
