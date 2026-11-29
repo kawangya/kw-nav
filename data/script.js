@@ -181,6 +181,10 @@
 
     html = html.replace(/\*\*([^\*]+)\*\*/g, '<strong>$1</strong>');
     html = html.replace(/`([^`]+)`/g, '<code>$1</code>');
+    
+    // 👇 新增这行：将文本中的换行符转换为 <br> 标签
+    html = html.replace(/\n/g, '<br>');
+    
     return html;
   }
 

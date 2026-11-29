@@ -227,7 +227,7 @@ mark { background: transparent; color: var(--accent); font-weight: 700; padding:
 .section-text code, .num-list code, .kv-value code { padding: 1px 5px; border-radius: 4px; background: var(--surface-2); color: var(--text); font-family: monospace; font-size: 12px; }
 .kv-list { display: flex; flex-direction: column; gap: 7px; margin: 0; padding: 0; list-style: none; }
 .kv-item { display: grid; grid-template-columns: 78px 1fr; gap: 10px; align-items: baseline; font-size: 13px; }
-.kv-label { color: var(--text-mute); font-weight: 500; flex-shrink: 0; font-family: monospace; font-size: 12px; }
+.kv-label { color: var(--text-dim); font-weight: 700; flex-shrink: 0; font-family: monospace; font-size: 12px; }
 .kv-value { color: var(--text); min-width: 0; word-break: break-word; }
 .kv-note { display: block; margin-top: 1px; font-size: 12px; color: var(--text-mute); }
 .num-list { margin: 0; padding: 0; list-style: none; counter-reset: item; display: flex; flex-direction: column; gap: 8px; }
@@ -241,21 +241,18 @@ mark { background: transparent; color: var(--accent); font-weight: 700; padding:
 .section-img-fail { padding: 26px 12px; text-align: center; font-size: 12px; color: var(--text-mute); background: var(--surface-2); border: 1px dashed var(--border-strong); border-radius: 10px; }
 .modal-body img { max-width: 100%; height: auto; border-radius: 8px; }
 
-.code-box { margin: 12px 0; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); background: var(--surface-2); }
-.code-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; background: var(--surface); border-bottom: 1px solid var(--border); padding: 6px 14px; }
-.code-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text); font-size: 12px; font-family: Consolas, Monaco, monospace; font-weight: 600; }
-.code-block { margin: 0; padding: 12px 16px; color: var(--text); font-family: Consolas, Monaco, "Courier New", monospace; font-size: 13px; line-height: 1.6; overflow-x: auto; white-space: pre; }
+.code-box { margin: 14px 0; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); background: var(--surface-2); }
+.code-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; background: transparent;/* 保持与代码区同底色 */ padding: 10px 16px; border-bottom: 1px solid var(--border); /* 加回一条细线 */}
+.code-title { flex: 1;  min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text); font-size: 13px; font-family: Consolas, Monaco, monospace; font-weight: 700; }
+.code-block { margin: 0; padding: 12px 16px; color: var(--text); font-family: Consolas, Monaco, "Courier New", monospace; font-size: 13px; line-height: 1.7; overflow-x: auto; white-space: pre; }
 .code-block code { font-family: inherit; }
-.code-copy { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; padding: 0; border: none; border-radius: 6px; background: transparent; color: inherit; opacity: .55; cursor: pointer; transition: opacity .15s, background-color .15s, color .15s; }
-.code-copy:hover { opacity: 1; background: rgba(128,128,128,.15); }
+.code-copy { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; padding: 0; border: none; border-radius: 6px; background: transparent; color: var(--text-dim); cursor: pointer; transition: opacity .15s, background-color .15s, color .15s; opacity: 0.7;}
+.code-copy:hover { color: var(--text);background: rgba(128,128,128,.15); opacity: 1;}
 .code-copy:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 .code-copy .ico-check { display: none; }
 .code-copy.copied { color: #4a9c6d; opacity: 1; }
 .code-copy.copied .ico-copy { display: none; }
 .code-copy.copied .ico-check { display: block; }
-[data-theme="dark"] .code-box { background: #121212; border-color: #333; }
-[data-theme="dark"] .code-head { background: #1e1e1e; color: #a0a0a0; border-bottom-color: #333; }
-[data-theme="dark"] .code-block { color: #d4d4d4; }
 
 .lightbox { position: fixed; inset: 0; z-index: 120; display: flex; align-items: center; justify-content: center; padding: 40px 24px 76px; background: rgba(15, 14, 12, .88); backdrop-filter: blur(6px); opacity: 0; visibility: hidden; transition: all .2s; cursor: default; overflow: hidden; touch-action: none; }
 .lightbox.show { opacity: 1; visibility: visible; }

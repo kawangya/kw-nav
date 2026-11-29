@@ -11,7 +11,7 @@
           {
             "label": "公众号",
             "value": "卡王的小窝",
-            "note": "皮肤可以以文件形式发送，或发送网盘链接"
+            "note": "皮肤以网盘链接形式发送(文件形式不能用了)"
           },
           {
             "label": "QQ",
@@ -35,39 +35,19 @@
         ]
       },
       {
-        "type": "kv",
+        "type": "text",
         "title": "投稿格式",
-        "items": [
-          {
-            "label": "皮肤名称",
-            "value": "必填"
-          },
-          {
-            "label": "皮肤风格",
-            "value": "原版 / 科幻 / 神话 / 其他"
-          },
-          {
-            "label": "皮肤类型",
-            "value": "粗臂 / 细臂"
-          },
-          {
-            "label": "皮肤简介",
-            "value": "可选项"
-          },
-          {
-            "label": "皮肤文件",
-            "value": "按上方投稿方式发送"
-          },
-          {
-            "label": "皮肤封面",
-            "value": "可选项"
-          }
-        ]
+        "text": "考虑到有些哥们喜欢乱搞，不再接受简介与封面自定义，投稿时仅需下方模板内容即可。"
+      },
+      {
+        "type": "code",
+        "title": "皮肤投稿模板",
+        "text": "皮肤名称：\n皮肤类型：（粗臂 / 细臂）\n皮肤文件：按上方投稿方式发送"
       },
       {
         "type": "text",
         "title": "审核与回复",
-        "text": "审核周期通常为 3-7 天。审核结果会通过你投稿时使用的渠道回复；未通过时会附上简要原因，可修改后重新投稿，次数不限。"
+        "text": "审核周期通常为 **3-7 天**。审核结果会通过你投稿时使用的渠道回复；未通过时会附上简要原因，可修改后重新投稿，次数不限。"
       }
     ],
     "links": [
@@ -139,7 +119,7 @@
       {
         "type": "text",
         "title": "二、上传并分享",
-        "text": "把崩溃报告或 latest.log 的内容上传到 [mclo.gs](https://mclo.gs/)，得到一个可分享的短链接。不要直接截图或整段粘贴到聊天框，长文本会被截断，很难排查。"
+        "text": "把崩溃报告或 `latest.log` 的内容上传到 [mclo.gs](https://mclo.gs/)，得到一个可分享的短链接。不要直接截图或整段粘贴到聊天框，长文本会被截断，很难排查。"
       },
       {
         "type": "num",
@@ -351,8 +331,10 @@
         "type": "text",
         "text": "教大家两种常见的 MC（Java版）开服联机方法。如果你的电脑配置不错且愿意折腾，选 **方案一**；如果你不想让电脑长期挂机，直接看文末的 **方案二**。"
       },
-      
-      { "type": "h2", "title": "方案一：本地开服 + SakuraFrp 穿透" },
+      {
+        "type": "h2",
+        "title": "方案一：本地开服 + SakuraFrp 穿透"
+      },
       {
         "type": "text",
         "title": "1. 新手必读：服务器类型区分",
@@ -361,9 +343,21 @@
       {
         "type": "kv",
         "items": [
-          { "label": "原版服", "value": "纯净体验，无任何修改", "note": "不能加任何模组或插件。代表端：**Vanilla**。" },
-          { "label": "插件服", "value": "在游戏外加辅助功能", "note": "可加领地、经济等插件，**玩家进服无需下载任何东西**。代表端：**Paper**、Purpur。" },
-          { "label": "模组服", "value": "改变游戏核心玩法", "note": "可加工业等模组，**玩家必须下载一模一样的模组才能进服**。代表端：**Fabric**、Forge、NeoForge。" }
+          {
+            "label": "原版服",
+            "value": "纯净体验，无任何修改",
+            "note": "不能加任何模组或插件。代表端：**Vanilla**。"
+          },
+          {
+            "label": "插件服",
+            "value": "在游戏外加辅助功能",
+            "note": "可加领地、经济等插件，**玩家进服无需下载任何东西**。代表端：**Paper**、Purpur。"
+          },
+          {
+            "label": "模组服",
+            "value": "改变游戏核心玩法",
+            "note": "可加工业等模组，**玩家必须下载一模一样的模组才能进服**。代表端：**Fabric**、Forge、NeoForge。"
+          }
         ]
       },
       {
@@ -374,12 +368,36 @@
       {
         "type": "kv",
         "items": [
-          { "label": "原版", "value": "[minecraft.net](https://www.minecraft.net/en-us/download/server)", "note": "最基础。**下载即 jar**。" },
-          { "label": "Paper", "value": "[papermc.io](https://papermc.io/downloads/paper)", "note": "优化性能、支持插件。**下载即 jar**。" },
-          { "label": "Fabric", "value": "[fabricmc.net](https://fabricmc.net/use/server/)", "note": "轻量模组。**下载即 jar**。" },
-          { "label": "Forge", "value": "[minecraftforge.net](https://files.minecraftforge.net/)", "note": "老牌模组。下载的是**安装器**，需先运行生成服务端。" },
-          { "label": "NeoForge", "value": "[neoforged.net](https://projects.neoforged.net/neoforged/neoforge)", "note": "Forge 分支。**下载即 jar**。" },
-          { "label": "Purpur", "value": "[purpurmc.org](https://purpurmc.org/downloads)", "note": "高可配置。**下载即 jar**。" }
+          {
+            "label": "原版",
+            "value": "[minecraft.net](https://www.minecraft.net/en-us/download/server)",
+            "note": "最基础。**下载即 jar**。"
+          },
+          {
+            "label": "Paper",
+            "value": "[papermc.io](https://papermc.io/downloads/paper)",
+            "note": "优化性能、支持插件。**下载即 jar**。"
+          },
+          {
+            "label": "Fabric",
+            "value": "[fabricmc.net](https://fabricmc.net/use/server/)",
+            "note": "轻量模组。**下载即 jar**。"
+          },
+          {
+            "label": "Forge",
+            "value": "[minecraftforge.net](https://files.minecraftforge.net/)",
+            "note": "老牌模组。下载的是**安装器**，需先运行生成服务端。"
+          },
+          {
+            "label": "NeoForge",
+            "value": "[neoforged.net](https://projects.neoforged.net/neoforged/neoforge)",
+            "note": "Forge 分支。**下载即 jar**。"
+          },
+          {
+            "label": "Purpur",
+            "value": "[purpurmc.org](https://purpurmc.org/downloads)",
+            "note": "高可配置。**下载即 jar**。"
+          }
         ]
       },
       {
@@ -406,12 +424,14 @@
           "打开 SakuraFrp，创建隧道（选 TCP，IP 填 `127.0.0.1`，端口 `25565`），启动后把生成的公网地址发给朋友即可。"
         ]
       },
-
-      { "type": "h2", "title": "方案二：简幻欢（一键云端开服）" },
+      {
+        "type": "h2",
+        "title": "方案二：简幻欢（一键云端开服）"
+      },
       {
         "type": "text",
         "title": "纯小白福音",
-        "text": "如果你不想搞穿透、不想学代码，也不想玩的时候一直开着电脑，强烈推荐使用 **简幻欢（Simpfun）**。\n\n这是一个稳定运营多年的公益开服平台，最大亮点是**每日签到答题送 50 积分，即可白嫖 4核16G 的高配服务器**。不仅无需本地挂机，还自带三线 BGP 低延迟和自动备份，开服极其省心。"
+        "text": "如果你不想搞穿透、不想学代码，也不想玩的时候一直开着电脑，强烈推荐使用 **简幻欢（Simpfun）**。这是一个稳定运营多年的公益开服平台，最大亮点是**每日签到答题送 50 积分，即可白嫖 4核16G 的高配服务器**。不仅无需本地挂机，还自带三线 BGP 低延迟和自动备份，开服极其省心。"
       },
       {
         "type": "num",
