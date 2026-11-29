@@ -311,18 +311,6 @@
     ]
   },
   {
-    "tag": "知识",
-    "noModal": true,
-    "title": "有趣的翻译工具",
-    "excerpt": "微信、QQ、腾讯电脑管家自带的截图翻译，Alt+A / Ctrl+Alt+A / Alt+D 一按就翻。",
-    "links": [
-      {
-        "text": "查看介绍",
-        "url": "https://mp.weixin.qq.com/s/fXPEWOPiUw_QUg8_We6URA"
-      }
-    ]
-  },
-  {
     "tag": "教程",
     "title": "MC 新手开服教程",
     "excerpt": "提供两种联机方案：本地开服 + 穿透（适合愿意折腾的玩家），或简幻欢云端一键开服（纯小白福音，签到即可白嫖）。",
