@@ -1098,7 +1098,13 @@
             {
               "name": "英伟达驱动",
               "url": "https://www.nvidia.cn/drivers/",
-              "desc": "NVIDIA 官方驱动下载页，可按显卡型号和系统筛选 Game Ready、Studio、生产分支或新特性分支驱动。"
+              "desc": "NVIDIA 官方驱动下载页，可按显卡型号和系统筛选 Game Ready、Studio、生产分支或新特性分支驱动。",
+              "links": [
+                {
+                  "text": "英伟达历史驱动检索站",
+                  "url": "https://nvidia.openxer.com/"
+                }
+              ]
             },
             {
               "name": "英特尔驱动",
