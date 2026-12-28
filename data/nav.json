@@ -135,11 +135,6 @@
               "name": "PCL CE",
               "url": "https://github.com/PCL-Community/PCL-CE",
               "desc": "PCL 启动器的社区维护版，基于开源代码二次开发，包含主线未上线的功能与改进；版本号不与官方严格对应，问题勿反馈官方，优先支持最新版与 Windows 环境。"
-            },
-            {
-              "name": "Axolotl Launcher",
-              "url": "https://axlmc.org/",
-              "desc": "开源免费、无广告的第三方 Minecraft 启动器，GPL-3.0 协议发布，跨平台支持 Windows / macOS / Linux，作者自称\"你的最后一款 Minecraft 启动器\"。"
             }
           ]
         },
@@ -188,6 +183,11 @@
               "name": "BBSMC",
               "url": "https://bbsmc.net/",
               "desc": "中文 Minecraft 资源社区，提供模组、整合包、光影、资源包下载与分享，含大量汉化整合包和多样玩法内容。"
+            },
+            {
+              "name": "XyeBBS",
+              "url": "https://www.xyebbs.com/",
+              "desc": "第三方 Minecraft 中文资源社区，主打整合包、模组、插件、地图的下载分享 + 服务器发布 + 开服租赁。"
             },
             {
               "name": "Planet",
