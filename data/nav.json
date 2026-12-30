@@ -96,6 +96,32 @@
           ]
         },
         {
+          "id": "group_1798588511101",
+          "title": "基岩版启动器",
+          "items": [
+            {
+              "name": "LeviMC",
+              "url": "https://levimc.org/",
+              "desc": "一套面向 Minecraft 基岩版（Bedrock Edition）的开源模组生态，提供玩家用的启动器、服主用的模组加载器、开发者用的 API，一条龙覆盖\"玩模组 / 开模组服 / 写模组\"三件事，GitHub 全程开源开发。"
+            },
+            {
+              "name": "BedrockBoot",
+              "url": "https://bb.roundstudio.top/",
+              "desc": "一款面向 Windows 与 Linux 的开源 Minecraft 基岩版启动器，基于 BedrockLauncher.Core 二次开发，Avalonia + C# 编写，GPL-3.0，主打把游戏下载、CurseForge 资源、多实例管理和自研联机全塞进一个启动器里。"
+            },
+            {
+              "name": "BMCBL",
+              "url": "https://bmcbl.chlna6666.com/",
+              "desc": "一款开源的 Minecraft 基岩版第三方桌面启动器，由 Chlna6666 及贡献者开发维护，遵循 GPL-3.0 协议。它当前采用 Rust + GPUI 原生界面架构（已从早期的 Tauri/React 完全迁移），通过 nova-gfx 渲染路径调用 GPU 硬件加速，主打在 Windows 上提供集“下载、管理、地图编辑”于一体的单体启动器体验。"
+            },
+            {
+              "name": "Bedrock Launcher",
+              "url": "https://github.com/BedrockLauncher/BedrockLauncher",
+              "desc": "一款非官方的 Minecraft 基岩版（Windows 版）第三方启动器，由 CarJem 及社区贡献者用 C# 编写，GPL-3.0 开源。它的定位很纯粹：把 Java 版启动器那种\"多版本随意切换\"的体验搬到基岩版上——官方启动器只能玩最新版，而它能装并切换几乎所有历史版本。它是前面几款启动器（BMCBL、BedrockBoot、LeviLauncher）的\"老前辈\"，也是基岩版第三方启动器里资历最老的一个。"
+            }
+          ]
+        },
+        {
           "id": "group_1793454191448",
           "title": "基岩版本库",
           "items": [
