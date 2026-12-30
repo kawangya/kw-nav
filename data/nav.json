@@ -113,7 +113,7 @@
         },
         {
           "id": "group_1798588511101",
-          "title": "基岩版启动器",
+          "title": "基岩版启动器（PC）",
           "items": [
             {
               "name": "LeviMC",
@@ -139,7 +139,7 @@
         },
         {
           "id": "launcher",
-          "title": "三方启动器（PC）",
+          "title": "Java启动器（PC）",
           "items": [
             {
               "name": "HMCL",
@@ -166,7 +166,7 @@
         },
         {
           "id": "group_1793455568286",
-          "title": "三方启动器（安卓）",
+          "title": "Java启动器（安卓）",
           "items": [
             {
               "name": "FCL",
